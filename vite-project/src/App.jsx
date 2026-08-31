@@ -2,7 +2,7 @@ import './App.css';
 
 // Components
 import NavBar from './components/Navbar/Navbar';
-import FoundersListItem from './components/FoundersListItem/FoundersListItem';
+import FoundersList from './components/FoundersList/FoundersList';
 
 const founders = [
   {
@@ -43,19 +43,7 @@ function App () {
         <p>If you can't explain it to a fifth-grader, our product does it.</p>
       </main>
 
-      {/* Founders Section */}
-      <h2>Our Criminals</h2>
-      <ul>
-        {founders.map( (founder, idx) => {
-          return <FoundersListItem
-              key={founder.id}
-              name={founder.name}
-              title={founder.title}
-              credential={founder.credential}
-            />
-        } )}
-      </ul>
-
+      <FoundersList founders={founders}/>
     </>
   );
 };

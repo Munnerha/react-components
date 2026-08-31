@@ -1,6 +1,6 @@
 import './Navbar.css'
 
-function NavBar({name = "Name MISSING",}){
+function NavBar(props){
   return (
     <nav id="top-navbar">
       <a href="/">Home</a>
